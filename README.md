@@ -1,2 +1,2 @@
 # DA-CCPTPM
-# Kết nối Jira
+# Kết nối với Jira
